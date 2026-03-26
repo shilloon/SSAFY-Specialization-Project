@@ -1,0 +1,2 @@
+ar_navigation/unity_export/**/*.so filter=lfs diff=lfs merge=lfs -text
+ar_navigation/unity_export/**/*.aar filter=lfs diff=lfs merge=lfs -text
